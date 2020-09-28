@@ -1,10 +1,13 @@
-# Miami University
-## College of Engineering and Computing
-## Department of Electrical and Computer Engineering
-### ECE 387 Embedded Systems Designs
-### Joel Kimball
-### Michaela Mitchell
-### April 24th, 2020
+**Miami University**
+
+**College of Engineering and Computing**
+**Department of Electrical and Computer Engineering**
+
+ECE 387 Embedded Systems Designs
+
+Michaela Mitchell
+
+April 24th, 2020
 
 1.0 Abstract
 In this project I designed a three-story dollhouse to be a high-tech children’s toy and a demonstration of home automation. I implemented an alarm system which is triggered if there is an object within 10 centimeters of the right side of the dollhouse, an elevator system that moves between floors based on a user input via an infrared remote, and an automated LED lighting system on each floor. The status of the dollhouse is shown on a liquid crystal display. In addition to these more standard home automation aspects of the project, the dollhouse can also enter and exit a “Haunted House” mode based on a user input, which causes the elevator to pseudo-randomly move up and down and the LED lights on each floor to pseudo-randomly flicker on and off. The complete system is controlled using a finite state machine implemented on an Arduino microcontroller.
